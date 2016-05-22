@@ -16,29 +16,19 @@ Cette documentation montre comment souscrire un abonnement _Premium_ et ensuite 
 
 Se rendre sur le site http://www.coco.fr/ et entrer un pseudo, un sexe, un âge et un code postal :
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-login.png
-
 Cliquer sur le bouton « Entrée », la fenêtre de chat s'ouvre.
 
 ### Authentification e-mail
 
 Cette étape n'est pas indispensable, mais utiliser l'authentification e-mail permet d'associer son profil à une adresse e-mail et de pouvoir éventuellement récupérer son profil par e-mail.
 
-Cliquer sur le bouton « Profil » et ensuite sur « Mail Non » :
+Cliquer sur le bouton « Profil » et ensuite sur « Mail Non »
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-profil.png
+Rentrer une adresse e-mail dans la boîte de dialogue venant de s'ouvrir
 
-Rentrer une adresse e-mail dans la boîte de dialogue venant de s'ouvrir :
+Se rendre dans sa messagerie, ouvrir le courriel reçu de « contact@coco.fr » et cliquer sur le lien hypertexte de validation de l'adresse e-mail rentrée
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-e-mail-input.png
-
-Se rendre dans sa messagerie, ouvrir le courriel reçu de « contact@coco.fr » et cliquer sur le lien hypertexte de validation de l'adresse e-mail rentrée : 
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-gmail.png
-
-Après le clic le sur le lien hypertexte de validation, une page web s'affiche informant du succès de la validation :
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-success-verification.png
+Après le clic le sur le lien hypertexte de validation, une page web s'affiche informant du succès de la validation
 
 La validation est terminée, retourner sur la fenêtre de chat Coco.fr.
 
@@ -49,41 +39,25 @@ De retour dans la fenêtre de chat, cliquer sur le bouton « _Premium_ », une n
  * 3 mois : 11 €
  * 1 an : 44 €
 
-Cliquer sur «  1 mois : 5 € » :
+Cliquer sur «  1 mois : 5 € »
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-pack-premium.png
+Rentrer une adresse e-mail dans le champ correspondant afin de recevoir un reçu de paiement
 
-Rentrer une adresse e-mail dans le champ correspondant afin de recevoir un reçu de paiement :
+Rentrer un numéro de carte bancaire, une date de fin de validité et un cryptogramme visuel. Puis cliquer le bouton « Valider » pour valider le paiement
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-input-confirmation-e-mail.png
+Une nouvelle page s'affiche en cas de réussite du paiement
 
-Rentrer un numéro de carte bancaire, une date de fin de validité et un cryptogramme visuel. Puis cliquer le bouton « Valider » pour valider le paiement : 
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-payment.png
-
-Une nouvelle page s'affiche en cas de réussite du paiement :
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-payment-success.png
-
-Fermer la fenêtre précédente et retourner sur la fenêtre de chat. Sélectionner un pseudo et cliquer sur le bouton info qui est en forme de point d'interrogation. Si trois lignes s'affichent dans la fenêtre de chat cela signifie que la souscription au _pack Premium_ est activé :
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-info.png
+Fermer la fenêtre précédente et retourner sur la fenêtre de chat. Sélectionner un pseudo et cliquer sur le bouton info qui est en forme de point d'interrogation. Si trois lignes s'affichent dans la fenêtre de chat cela signifie que la souscription au _pack Premium_ est activé
 
 ### Récupération des valeurs de « myavatar »  et « mypass »
 
 L'utilisateur est authentifié par deux valeurs, appelées « myavatar »  et « mypass », concaténées et contenues dans le cookie portant le nom « samedi ». 
 
-Cliquer sur l'icône de en forme de planète terre juste à gauche de l'URL dans la barre d'adresse. Une petite boîte de dialogue s'affiche. Cliquer sur le bouton « _Plus d'informations..._ » de cette boîte de dialogue :
+Cliquer sur l'icône de en forme de planète terre juste à gauche de l'URL dans la barre d'adresse. Une petite boîte de dialogue s'affiche. Cliquer sur le bouton « _Plus d'informations..._ » de cette boîte de dialogue
 
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-more-info.png
-
-La boîte de dialogue d'informations sur la page s'ouvre. Cliquer sur le bouton « _Voir les cookies_ » :
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco-view-cookies.png
+La boîte de dialogue d'informations sur la page s'ouvre. Cliquer sur le bouton « _Voir les cookies_ »
 
 Une autre boîte de dialogue « Cookie » s'ouvre. Chercher le cookie « samedi » et cliquer dessus. Dans le champ contenu s'affiche les valeurs concaténées de  « myavatar »  et « mypass ».
-
-http://cocobot.googlecode.com/svn/wiki/coco-subscribe/coco--samedi-cookie.png
 
 Dans cet exemple, la valeur du cookie est « 816356817XYZPAHPFLFRIEBWDNDZD » :
  * « myavatar » correspond aux neufs premiers chiffres c'est à dire « 816356817 »
