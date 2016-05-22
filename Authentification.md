@@ -3,7 +3,7 @@
 ## Introduction
 Cette page documente le formulaire d'authentification du site Web « Coco.fr ».
 
-## Authentification sur le site Web =
+## Authentification sur le site Web
 
 ### Le formulaire HTML
 L'authentification se fait sur la page « http://coco.fr/index.htm », qui contient un formulaire assez simple.
