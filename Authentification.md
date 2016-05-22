@@ -9,7 +9,7 @@ Cette page documente le formulaire d'authentification du site Web « Coco.fr ».
 L'authentification se fait sur la page « http://coco.fr/index.htm », qui contient un formulaire assez simple.
 
 Le formulaire demande :
-* Un pseudo : un pseudonyme de 4 à 16 caractères. Variable *nicko*.  
+* Un pseudo : un pseudonyme de 4 à 16 caractères. Variable `nicko`.  
 * Le sexe : homme ou femme. Variable `typeo2`. 
 * L'âge : un âge de 18 à 89 ans. Variable `ageu`.
 * Le code postal. Variable `zipo`.
@@ -26,11 +26,11 @@ Par exemple si la chaîne de caractères du cookie `coda` est la suivante : « `
 * `citydio` = 30915
 
 ## La fonction `verifPseudo()` qui vérifie le code postal
-Un évènement `*onKeyUp*` est associé au champ `*zipo*` lorsque l'utilisateur entre son code postal. À chaque fois qu'une touche est relâchée, la fonction « `verifPseudo()` » du script « http://coco.fr/codipos.js ». est appelée.
+Un évènement `onKeyUp` est associé au champ `zipo` lorsque l'utilisateur entre son code postal. À chaque fois qu'une touche est relâchée, la fonction « `verifPseudo()` » du script « http://coco.fr/codipos.js ». est appelée.
 
 Comme son nom ne l'indique pas la fonction « `verifPseudo()` » vérifie le code postal et charge un fichier !JavaScript différent suivant le code postal entré.
 
-Par exemple si l'utilisateur entre le code postal « `_75001_` » le fichier « http://coco.fr/cocoland/75001.js » sera chargé. Le fichier chargé assigne une chaîne de caractère à la variable `*cityco*` et appelle la fonction « `procecodo()` »
+Par exemple si l'utilisateur entre le code postal « `_75001_` » le fichier « http://coco.fr/cocoland/75001.js » sera chargé. Le fichier chargé assigne une chaîne de caractère à la variable `cityco` et appelle la fonction « `procecodo()` »
 
 Voici l'exemple du script « 75001.js » chargé :
 
@@ -39,16 +39,16 @@ var cityco='30915*PARIS*';
 procecodo();
 `
 
-La fonction « `procecodo()` » initialise les variables `*townzz*` et `*citydio*`. Dans notre exemple ces deux variables sont initialisées comm suit :
-* `*townzz* : PARIS`
-* `*citydio* : 30915`
+La fonction « `procecodo()` » initialise les variables `townzz` et `citydio`. Dans notre exemple ces deux variables sont initialisées comm suit :
+* `townzz : PARIS`
+* `citydio : 30915`
 
 ## La fonction `validatio()`
 
 Lorsque le bouton « `_Entrée_` » est pressé, la fonction « `validatio()` » du script « http://coco.fr/codipos.js » est appelée qui :
-* Vérifie que la longueur de la chaîne de caractères `*nickidol*` , le pseudonyme,  est supérieure à trois caractères.
-* Vérifie que la variable  `*ageuq*`, l'âge, est supérieure à au nombre quatorze.
-* Vérifie que le code postal a bien été entré en vérifiant la variable `*citydio*` et fabrique une chaîne de caractères `*citygood*` en copiant la valeur `*citydio*` précédée du nombre de caractères zéros nécessaires.
+* Vérifie que la longueur de la chaîne de caractères `nickidol` , le pseudonyme,  est supérieure à trois caractères.
+* Vérifie que la variable  `ageuq`, l'âge, est supérieure à au nombre quatorze.
+* Vérifie que le code postal a bien été entré en vérifiant la variable `citydio` et fabrique une chaîne de caractères `citygood` en copiant la valeur `citydio` précédée du nombre de caractères zéros nécessaires.
 * Créé la variable `infom` basé sur la concaténation des valeurs suivantes : `nickidol + "#" + typum + "#" + ageuq + "#" + townzz + "#" + citygood + "#0#" + cookav +"#"`. Voici un exemple :
     # `nickidol` : Simon
     # `typum` : 1
