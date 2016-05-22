@@ -1,6 +1,6 @@
 # Comment s'enregistrer sur le chat Coco.fr
 
-## Introduction =
+## Introduction
 
 Normalement, le site Coco.fr se prétend être un chat sans inscription. C'est à dire que l'entrée d'un pseudo, du sexe, de l'âge et du code postal suffisent à utiliser le chat.
 
