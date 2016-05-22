@@ -12,7 +12,7 @@ Quand la page «  http://www.coco.fr/chat/index.html#nickidol#typum#ageuq#citygo
  * `initial()` à la ligne 1 251 du fichier « initio.js ».
  * `resinit()` à la ligne 551 du fichier « onglet.js ».
 
-#### Cookie Flash ===
+#### Cookie Flash
 
 La page « http://www.coco.fr/chat/index.html » comporte une animation [http://fr.wikipedia.org/wiki/Adobe_Flash_Player Abobe Flash] invisible « http://www.coco.fr/chat/chat.swf » utilisée uniquement pour disposer des _cookies Flash_, appelé les [http://fr.wikipedia.org/wiki/Local_Shared_Object objets locaux partagés (en anglais Local Shared Objects ou LSO]).
 <code language="html">
@@ -106,7 +106,7 @@ Deux minuteries sont initialisée avec la fonction JavaScript « `setTimeout()` 
  * Pour appeler la méthode « `firsty()` » au bout de 200 millisecondes.
  * Pour appeler la méthode « `pret()` » au bout de 300 millisecondes.
    
-=== Fonction « `firsty()` » ===
+#### Fonction « `firsty()` »
 
 La fonction « `firsty()` » est déclarée à la ligne 1 388 du fichier « http://www.coco.fr/chat/initio.js ».
 
@@ -123,7 +123,7 @@ Dans notre cas :
  agix( "http://46.105.32.143:80/40Simon*371309157636446650?7619933.453716727", 4);
 `
 
-===  Fonction « `agix()` » ===
+####  Fonction « `agix()` »
 
 La fonction « `agix()` » est la base de la communication de type Ajax entre le client et le serveur et est déclarée à la ligne 346 du fichier « recherche.js ».
 
